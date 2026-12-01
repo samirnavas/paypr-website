@@ -70,7 +70,7 @@ header {
 
 .brand svg,
 .brand img {
-    height: clamp(24px, 3.6vw, 30px);
+    height: 0.74em;
     width: auto;
     display: block;
     flex-shrink: 0;
