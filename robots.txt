@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://samirnavas.github.io/paypr-website/sitemap.xml

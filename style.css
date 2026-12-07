@@ -149,6 +149,31 @@ p {
     text-align: center;
 }
 
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px;
+    margin-top: 24px;
+}
+
+.store-badge {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 10px;
+    transition: opacity 0.15s ease;
+}
+
+.store-badge:hover {
+    opacity: 0.9;
+}
+
+.store-badge img {
+    height: 54px;
+    width: auto;
+    display: block;
+}
+
 .hero {
     display: grid;
     grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
@@ -163,8 +188,12 @@ article:not(.legal) {
     padding: clamp(20px, 3.5vw, 28px);
 }
 
-.preview h2 {
+.preview h2,
+.preview .preview-amount {
     font-size: clamp(34px, 5vw, 48px);
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.025em;
     margin: 0;
 }
 
@@ -270,6 +299,11 @@ summary:focus-visible {
 
     .button {
         width: 100%;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+        align-items: flex-start;
     }
 
     .bars {
